@@ -1,0 +1,79 @@
+{
+  "dataset_info": {
+    "name": "synthetic_baseline",
+    "description": "Synthetic oil supply data from 2010-01-01 to 2025-01-01",
+    "version": 1,
+    "created": "2026-01-10T10:42:30.497063",
+    "created_by": "SyntheticDataGenerator",
+    "rows": 180,
+    "columns": 18,
+    "column_names": [
+      "opec_core",
+      "non_opec_stable",
+      "high_risk",
+      "total_production",
+      "opec_core_share",
+      "non_opec_stable_share",
+      "high_risk_share",
+      "disruption_occurred",
+      "disruption_severity",
+      "hormuz_disruption",
+      "suez_disruption",
+      "malacca_disruption",
+      "bab_el_mandeb_disruption",
+      "any_infrastructure_disruption",
+      "any_supply_disruption",
+      "year",
+      "month",
+      "period_index"
+    ]
+  },
+  "data_summary": {
+    "date_range": {
+      "start": "2010-01-31 00:00:00",
+      "end": "2024-12-31 00:00:00",
+      "n_periods": 180
+    },
+    "production": {
+      "mean": 107.56548881445896,
+      "min": 93.39733461687739,
+      "max": 120.18149092955996,
+      "std": 6.005796558791487
+    },
+    "high_risk_share": {
+      "mean": 0.17096264418199156,
+      "min": 0.14108699158110227,
+      "max": 0.20308526545725933,
+      "std": 0.011958333412498107
+    },
+    "disruptions": {
+      "count": 20,
+      "rate": 0.1111111111111111,
+      "affected_periods": 20,
+      "mean_severity": 9.35
+    },
+    "infrastructure": {
+      "count": 5,
+      "rate": 0.027777777777777776
+    }
+  },
+  "file_paths": {
+    "csv": "d:\\oil_risk_project\\oil_risk_final\\outputs\\datasets\\synthetic_baseline.csv",
+    "metadata": "d:\\oil_risk_project\\oil_risk_final\\outputs\\metadata\\synthetic_baseline_metadata.json",
+    "sample": "d:\\oil_risk_project\\oil_risk_final\\outputs\\datasets\\synthetic_baseline_sample.csv"
+  },
+  "config_snapshot": {
+    "RANDOM_SEED": 42,
+    "BASE_PRODUCTION": {
+      "opec_core": 40.0,
+      "non_opec_stable": 42.0,
+      "high_risk": 18.0
+    },
+    "BASE_DISRUPTION_PROB_MONTHLY": 0.05,
+    "RISK_WEIGHTS": {
+      "structural_risk": 0.4,
+      "historical_probability": 0.4,
+      "infrastructure_risk": 0.2
+    }
+  }
+}

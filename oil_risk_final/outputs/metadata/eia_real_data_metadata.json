@@ -1,0 +1,81 @@
+{
+  "dataset_info": {
+    "name": "eia_real_data",
+    "description": "Real EIA data with auto-detected disruptions",
+    "version": 1,
+    "created": "2026-01-19T07:46:00.389220",
+    "created_by": "SyntheticDataGenerator",
+    "rows": 633,
+    "columns": 20,
+    "column_names": [
+      "opec_core",
+      "non_opec_stable",
+      "high_risk",
+      "total_production",
+      "opec_core_share",
+      "non_opec_stable_share",
+      "high_risk_share",
+      "disruption_occurred",
+      "disruption_severity",
+      "disruption_countries",
+      "disruption_impact_mbpd",
+      "hormuz_disruption",
+      "suez_disruption",
+      "malacca_disruption",
+      "bab_el_mandeb_disruption",
+      "any_infrastructure_disruption",
+      "any_supply_disruption",
+      "year",
+      "month",
+      "period_index"
+    ]
+  },
+  "data_summary": {
+    "date_range": {
+      "start": "1973-01-01 00:00:00",
+      "end": "2025-09-01 00:00:00",
+      "n_periods": 633
+    },
+    "production": {
+      "mean": 51.94433869680849,
+      "min": 29.914,
+      "max": 72.74393240128502,
+      "std": 12.033541139546353
+    },
+    "high_risk_share": {
+      "mean": 0.24334124276325025,
+      "min": 0.15816310662095454,
+      "max": 0.40278792527098706,
+      "std": 0.05125410068608244
+    },
+    "disruptions": {
+      "count": 256,
+      "rate": 0.40442338072669826,
+      "affected_periods": 256,
+      "mean_severity": 6.8203125
+    },
+    "infrastructure": {
+      "count": 0,
+      "rate": 0.0
+    }
+  },
+  "file_paths": {
+    "csv": "d:\\oil_risk_project\\oil_risk_final\\oil_risk_final\\outputs\\datasets\\eia_real_data.csv",
+    "metadata": "d:\\oil_risk_project\\oil_risk_final\\oil_risk_final\\outputs\\metadata\\eia_real_data_metadata.json",
+    "sample": "d:\\oil_risk_project\\oil_risk_final\\oil_risk_final\\outputs\\datasets\\eia_real_data_sample.csv"
+  },
+  "config_snapshot": {
+    "RANDOM_SEED": 42,
+    "BASE_PRODUCTION": {
+      "opec_core": 40.0,
+      "non_opec_stable": 42.0,
+      "high_risk": 18.0
+    },
+    "BASE_DISRUPTION_PROB_MONTHLY": 0.05,
+    "RISK_WEIGHTS": {
+      "structural_risk": 0.4,
+      "historical_probability": 0.4,
+      "infrastructure_risk": 0.2
+    }
+  }
+}
